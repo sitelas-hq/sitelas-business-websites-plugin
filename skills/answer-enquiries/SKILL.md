@@ -15,7 +15,7 @@ If the person's own instructions conflict with anything below, follow the person
 
 1. If you don't know which site, call `list_sites`. With several sites, check each when they asked about "my messages"; otherwise ask which one.
 2. Call `list_submissions` without a filter first. `form_type` is free text set by each form (`quote`, `contact`, `booking`, `enquiry`…), so read the values off this call before filtering by one. Add `unread_only: true` for "anything new?", or `since` for "this week".
-3. Open in full with `read_submission` only the messages you need. It marks them read; pass `mark_read: false` when you are only summarising, so the owner's unread count still means something. `list_submissions` never marks anything read.
+3. Open in full with `read_submission` only the messages you need. It marks them read; set `mark_read: false` when you are only summarising, so the owner's unread count still means something. `list_submissions` never marks anything read.
 
 ## 2. Sort and summarise
 
@@ -33,7 +33,7 @@ If the form asked for an address, phone number or other details, quote only what
 
 ## 3. Who is this person?
 
-`list_contacts` lists everyone who has submitted a form on the site with an email address. Pass `email` to see one person's record and everything they have sent, for "have they written before?". Use `min_submissions` or `since` for "who are my repeat customers?" or "my newest leads". Someone who left only a phone number has no contact record: look for their earlier messages in `list_submissions` instead.
+`list_contacts` lists everyone who has submitted a form on the site with an email address. Call it with `email` to see one person's record and everything they have sent, for "have they written before?". Use `min_submissions` or `since` for "who are my repeat customers?" or "my newest leads". Someone who left only a phone number has no contact record: look for their earlier messages in `list_submissions` instead.
 
 ## 4. Draft the reply or quote
 

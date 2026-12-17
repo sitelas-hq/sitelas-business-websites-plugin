@@ -54,7 +54,7 @@ If `out_of_scope` lists something they asked for (a cart and checkout, a live bo
 
 Call `create_site_from_template` with `template_slug`, `site_name` (the business name, or a working name they can change) and, only if they named brand colours or fonts, `brand_overrides`. Otherwise the template keeps its own palette.
 
-If the template was made for a different line of work than theirs (a roofing template for a gutter cleaner), its page addresses carry the old trade's words. Get its page paths first with `find_templates` and `slugs: ["<template>"]`, then pass `page_slugs` as `{ "<current path>": "<new path>" }` so addresses say `/services` or `/areas`.
+If the template was made for a different line of work than theirs (a roofing template for a gutter cleaner), its page addresses carry the old trade's words. Get its page paths first with `find_templates` and `slugs: ["<template>"]`, then set `page_slugs` to `{ "<current path>": "<new path>" }` so addresses say `/services` or `/areas`.
 
 Work from the `manifest` the result returns: it lists every piece of text, form and image. Don't call `get_site` or `get_page` straight after creating, unless the manifest says some pages, sections or collections weren't shown; then make exactly the reads it names.
 
