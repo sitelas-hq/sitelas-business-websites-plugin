@@ -1,0 +1,34 @@
+{
+  "name": "sitelas-business-websites",
+  "displayName": "Business Websites by Sitelas",
+  "version": "1.0.0",
+  "description": "Build and run your business website from Claude: for plumbers, electricians, HVAC, roofers, handymen, painters, landscapers, movers, auto shops, spas, gyms, clinics and other local businesses. Quote forms, replies to new enquiries drafted here, price and service updates by chat, and your own domain.",
+  "author": {
+    "name": "Code Axiom LLC",
+    "email": "contact@sitelas.com",
+    "url": "https://sitelas.com"
+  },
+  "homepage": "https://sitelas.com",
+  "repository": "https://github.com/sitelas-hq/sitelas-business-websites-plugin",
+  "license": "MIT",
+  "keywords": [
+    "business website",
+    "small business",
+    "local business",
+    "trades",
+    "contractor",
+    "plumber",
+    "electrician",
+    "hvac",
+    "roofing",
+    "landscaping",
+    "quote form",
+    "enquiries",
+    "custom domain",
+    "local seo"
+  ],
+  "privacyPolicyUrl": "https://sitelas.com/privacy",
+  "supportUrl": "https://sitelas.com/docs/trust#support",
+  "documentationUrl": "https://sitelas.com/docs/agents",
+  "termsOfServiceUrl": "https://sitelas.com/terms"
+}

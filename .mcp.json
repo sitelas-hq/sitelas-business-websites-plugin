@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sitelas": {
+      "type": "http",
+      "url": "https://sitelas.com/api/mcp"
+    }
+  }
+}
